@@ -1,1 +1,1 @@
-Welcome to the chromium-net-independent wiki!
+Welcome to the chromium-net wiki!
